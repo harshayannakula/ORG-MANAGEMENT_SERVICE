@@ -34,6 +34,8 @@ JWT_ALGORITHM=HS256
 
 ## ▶️ How to Run the Project Locally
 
+
+```bash
 1. Clone the Repository
 
 git clone https://github.com/harshayannakula/ORG-MANAGEMENT_SERVICE
